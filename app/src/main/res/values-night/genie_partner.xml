@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: Genie
+     SPDX-License-Identifier: Apache-2.0
+-->
+<!-- Genie branding for Google's setup wizard, dark theme: navy pages. -->
+<resources>
+    <color name="setup_design_layout_bg_color">@color/genie_navy</color>
+    <drawable name="setup_compat_status_bar_background">#00031B</drawable>
+    <color name="setup_compat_navigation_bar_bg_color">@color/genie_navy</color>
+    <color name="setup_compat_footer_bar_bg_color">@color/genie_navy</color>
+
+    <color name="setup_design_header_text_color">#FFFFFF</color>
+    <color name="setup_design_description_text_color">#C9CCDA</color>
+    <color name="setup_design_description_link_text_color">#5FE0E3</color>
+    <color name="setup_design_content_text_color">#C9CCDA</color>
+    <color name="setup_design_content_link_text_color">#5FE0E3</color>
+    <color name="setup_design_icon_color">@color/genie_gold</color>
+    <color name="setup_design_items_background_color">#0E1230</color>
+
+    <color name="setup_compat_footer_secondary_button_text_color">@color/genie_gold</color>
+</resources>

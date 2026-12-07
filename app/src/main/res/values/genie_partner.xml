@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: Genie
+     SPDX-License-Identifier: Apache-2.0
+-->
+<!-- Genie branding for Google's setup wizard. This app is its partner package, and
+     the wizard (and every page built on setupcompat/setupdesign, Genie's own pages
+     included) looks these up by name; setupcompat's PartnerConfig lists the keys.
+     Light theme: white pages, navy text, gold primary button, teal links.
+     Dark theme (values-night): navy pages. Colours match the website's. -->
+<resources>
+    <color name="genie_navy">#00031B</color>
+    <color name="genie_gold">#EFB743</color>
+
+    <!-- Page, status bar, navigation bar and footer bar -->
+    <color name="setup_design_layout_bg_color">#FFFFFF</color>
+    <drawable name="setup_compat_status_bar_background">#FFFFFF</drawable>
+    <color name="setup_compat_navigation_bar_bg_color">#FFFFFF</color>
+    <color name="setup_compat_footer_bar_bg_color">#FFFFFF</color>
+
+    <!-- Text -->
+    <color name="setup_design_header_text_color">@color/genie_navy</color>
+    <color name="setup_design_description_text_color">#4B5070</color>
+    <color name="setup_design_description_link_text_color">#0A7A7E</color>
+    <color name="setup_design_content_text_color">#4B5070</color>
+    <color name="setup_design_content_link_text_color">#0A7A7E</color>
+    <color name="setup_design_icon_color">#8A5B00</color>
+    <color name="setup_design_items_background_color">#F6F7FB</color>
+
+    <!-- Footer buttons: gold "Next", plain "Skip" -->
+    <color name="setup_compat_footer_primary_button_bg_color">@color/genie_gold</color>
+    <color name="setup_compat_footer_primary_button_text_color">@color/genie_navy</color>
+    <color name="setup_compat_footer_secondary_button_text_color">@color/genie_navy</color>
+</resources>
