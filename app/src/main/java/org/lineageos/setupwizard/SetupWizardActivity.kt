@@ -21,7 +21,12 @@ class SetupWizardActivity : AppCompatActivity() {
         if (LOGV) {
             Log.v(TAG, "onCreate savedInstanceState=$savedInstanceState")
         }
-        if (SetupWizardUtils.hasLeanback(this) && SetupWizardUtils.hasGMS(this)) {
+        // Genie: with Google's setup wizard installed it runs setup and this app is
+        // only its partner, on phones as well as TVs. If a HOME intent reaches this
+        // activity anyway (its HOME entry is only disabled once this app's process
+        // has started), step aside instead of starting a second flow on top.
+        if (SetupWizardUtils.hasGMS(this)) {
+            SetupWizardUtils.disableHome(this)
             finish()
             return
         }
