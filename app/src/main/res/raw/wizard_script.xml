@@ -286,38 +286,11 @@
         wizard:script="android.resource://com.google.android.setupwizard/xml/wizard_script_qr_provision_flow">
         <result wizard:action="oem_post_setup" />
     </WizardAction>
+    <!-- Genie: after Google's flow, go straight to the finish page. Lineage's
+         restore, device-specific, recovery update, Lineage settings, theme and
+         navigation pages are left out. -->
     <WizardAction
         id="oem_post_setup"
-        wizard:uri="intent:#Intent;package=org.lineageos.setupwizard;action=org.lineageos.setupwizard.LINEAGE_RESTORE_BACKUP;end">
-        <result wizard:action="device_specific" />
-    </WizardAction>
-    <WizardAction
-        id="device_specific"
-        wizard:uri="intent:#Intent;package=org.lineageos.setupwizard;action=org.lineageos.setupwizard.DEVICE_SPECIFIC;end">
-        <result wizard:action="recovery_update" />
-    </WizardAction>
-    <WizardAction
-        id="recovery_update"
-        wizard:uri="intent:#Intent;package=org.lineageos.setupwizard;action=org.lineageos.setupwizard.LINEAGE_RECOVERY_UPDATE;end">
-        <result wizard:action="lineage_settings" />
-    </WizardAction>
-    <WizardAction
-        id="lineage_settings"
-        wizard:uri="intent:#Intent;package=org.lineageos.setupwizard;action=org.lineageos.setupwizard.LINEAGE_SETTINGS;end">
-        <result wizard:action="theme_settings" />
-    </WizardAction>
-    <WizardAction
-        id="theme_settings"
-        wizard:uri="intent:#Intent;package=org.lineageos.setupwizard;action=org.lineageos.setupwizard.THEME_SETTINGS;end">
-        <result wizard:action="navigation_settings" />
-    </WizardAction>
-    <WizardAction
-        id="navigation_settings"
-        wizard:uri="intent:#Intent;package=org.lineageos.setupwizard;action=org.lineageos.setupwizard.NAVIGATION_SETTINGS;end">
-        <result wizard:action="finish" />
-    </WizardAction>
-    <WizardAction
-        id="finish"
         wizard:uri="intent:#Intent;package=org.lineageos.setupwizard;action=org.lineageos.setupwizard.LINEAGE_SETUP_COMPLETE;end">
         <result wizard:action="exit" />
     </WizardAction>
