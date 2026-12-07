@@ -16,7 +16,12 @@ android_app {
     system_ext_specific: true,
     platform_apis: true,
 
-    overrides: ["Provision"],
+    // Genie: SetupWizard is Google's setup wizard from Google apps. This wizard
+    // runs the whole flow and opens Google sign-in as one of its pages.
+    overrides: [
+        "Provision",
+        "SetupWizard",
+    ],
 
     optimize: {
         proguard_flags_files: ["proguard.flags"],

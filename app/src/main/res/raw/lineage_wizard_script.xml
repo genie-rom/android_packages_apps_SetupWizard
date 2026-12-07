@@ -55,6 +55,21 @@
     <WizardAction
         id="lockscreen_settings"
         wizard:uri="intent:#Intent;action=org.lineageos.setupwizard.LINEAGE_LOCKSCREEN_SETTINGS;end">
+        <result wizard:action="google_account" />
+    </WizardAction>
+
+    <!-- Genie: Google sign-in. Skips itself without Google apps. -->
+    <WizardAction
+        id="google_account"
+        wizard:uri="intent:#Intent;action=org.lineageos.setupwizard.GOOGLE_ACCOUNT;end">
+        <result wizard:action="agent_setup" />
+    </WizardAction>
+
+    <!-- Genie: the OpenAI API key page, in AgentCore (dev.agent.core). Skipped if
+         AgentCore is not installed. -->
+    <WizardAction
+        id="agent_setup"
+        wizard:uri="intent:#Intent;action=dev.agent.core.SETUP;end">
         <result wizard:action="finish" />
     </WizardAction>
 
