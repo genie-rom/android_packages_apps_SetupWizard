@@ -25,13 +25,6 @@
     <WizardAction
         id="lockscreen_settings"
         wizard:uri="intent:#Intent;action=org.lineageos.setupwizard.LINEAGE_LOCKSCREEN_SETTINGS;end">
-        <result wizard:action="google_account" />
-    </WizardAction>
-
-    <!-- Genie: Google sign-in. Skips itself without Google apps. -->
-    <WizardAction
-        id="google_account"
-        wizard:uri="intent:#Intent;action=org.lineageos.setupwizard.GOOGLE_ACCOUNT;end">
         <result wizard:action="finish" />
     </WizardAction>
 

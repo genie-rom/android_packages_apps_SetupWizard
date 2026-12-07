@@ -276,20 +276,6 @@
             </intent-filter>
         </activity>
 
-        <!-- Genie: Google sign-in page. -->
-        <activity
-            android:name=".account.GoogleAccountActivity"
-            android:label="@string/activity_label_empty"
-            android:configChanges="mcc|mnc"
-            android:immersive="true"
-            android:exported="false"
-            android:windowSoftInputMode="stateAlwaysHidden">
-            <intent-filter>
-                <action android:name="org.lineageos.setupwizard.GOOGLE_ACCOUNT" />
-                <category android:name="android.intent.category.DEFAULT" />
-            </intent-filter>
-        </activity>
-
         <activity
             android:name=".backup.RestoreIntroActivity"
             android:label="@string/activity_label_empty"
