@@ -29,3 +29,9 @@ path = ["gradle/wrapper/**", "gradle/gradle-daemon-jvm.properties"]
 precedence = "aggregate"
 SPDX-FileCopyrightText = "2007-2023 Gradle, Inc."
 SPDX-License-Identifier = "Apache-2.0"
+
+[[annotations]]
+path = ["app/src/main/res/drawable-nodpi/genie_logo.png"]
+precedence = "aggregate"
+SPDX-FileCopyrightText = "The Genie Project"
+SPDX-License-Identifier = "Apache-2.0"

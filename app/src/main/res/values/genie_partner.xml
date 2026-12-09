@@ -31,4 +31,6 @@
     <color name="setup_compat_footer_primary_button_bg_color">@color/genie_gold</color>
     <color name="setup_compat_footer_primary_button_text_color">@color/genie_navy</color>
     <color name="setup_compat_footer_secondary_button_text_color">@color/genie_navy</color>
+    <!-- Height of Genie's lamp on Lineage's welcome page (welcome_activity.xml). -->
+    <dimen name="genie_welcome_logo_height">220dp</dimen>
 </resources>

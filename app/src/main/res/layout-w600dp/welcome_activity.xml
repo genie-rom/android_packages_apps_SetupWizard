@@ -2,6 +2,7 @@
 <!--
      SPDX-FileCopyrightText: 2016 The CyanogenMod Project
      SPDX-FileCopyrightText: The LineageOS Project
+     SPDX-FileCopyrightText: The Genie Project
      SPDX-License-Identifier: Apache-2.0
 -->
 <com.google.android.setupdesign.GlifLayout xmlns:android="http://schemas.android.com/apk/res/android"
@@ -38,14 +39,15 @@
                 android:layout_weight="1"
                 android:orientation="vertical">
 
-                <com.google.android.setupdesign.view.SudLottieAnimationView
+                <!-- Genie: Genie's lamp instead of the LineageOS logo animation. -->
+                <ImageView
                     android:id="@+id/brand_logo"
                     android:layout_width="wrap_content"
                     android:layout_height="@dimen/welcome_wide_logo_height"
                     android:adjustViewBounds="true"
-                    app:lottie_autoPlay="true"
-                    app:lottie_loop="true"
-                    app:lottie_rawRes="@raw/lottie_welcome" />
+                    android:contentDescription="@null"
+                    android:scaleType="fitCenter"
+                    android:src="@drawable/genie_logo" />
 
                 <TextView
                     android:id="@+id/welcome_title"
